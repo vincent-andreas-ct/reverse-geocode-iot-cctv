@@ -99,4 +99,5 @@ with DAG(
         )
         return grouped_df
 
-    process_incremental_data(df=query_newly_added_cctv())
+    res_query_newly_added_cctv = query_newly_added_cctv()
+    res_process_incremental_data = process_incremental_data(res_query_newly_added_cctv)
